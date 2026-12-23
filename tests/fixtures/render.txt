@@ -605,3 +605,14 @@ a: 1
 b: "a"
 ```
 .
+
+directive-argument-inline-target [EXPECT_WARNING]:
+.
+.. sidebar:: _`Some label`
+
+   ABC
+.
+:::{sidebar} `` _`Some label` ``
+ABC
+:::
+.

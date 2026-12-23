@@ -38,7 +38,7 @@ class DirectiveNode(nodes.Element):
         )
 
 
-class ArgumentNode(nodes.Element):
+class ArgumentNode(nodes.TextElement):
     """The parsed argument of a directive."""
 
 
