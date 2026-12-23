@@ -639,3 +639,19 @@ tables-grid:
                         <paragraph>
                             col 2,4
 .
+
+directive-argument-inline-target:
+.
+.. sidebar:: _`Some label`
+
+   ABC
+.
+<document source="source">
+    <DirectiveNode conversion="parse_all" module="docutils.parsers.rst.directives.body.Sidebar" name="sidebar" options_list="">
+        <ArgumentNode>
+            <target ids="some-label" inline="True" names="some\ label">
+                Some label
+        <ContentNode>
+            <paragraph>
+                ABC
+.
